@@ -1,0 +1,7 @@
+{
+  "name": "English 6 - CK1",
+  "description": "Ứng dụng ôn thi học kỳ 1 Tiếng Anh 6 - Global Success. Tích hợp AI tạo ảnh thẻ và giấy chứng nhận.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
