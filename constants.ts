@@ -1,132 +1,138 @@
 
 import { Question } from './types';
 
-export const POOL_6: Question[] = [
-  // --- EASY ---
+export const POOL_7: Question[] = [
+  // Unit 1: Hobbies
   {
-    id: 1, unit: "Unit 1", difficulty: 'EASY',
-    question: "We often ______ to school by bike every morning.",
-    options: ["go", "goes", "going", "gone"],
-    correctAnswer: 0, explanation: "Chủ ngữ 'We' dùng động từ nguyên mẫu ở thì hiện tại đơn."
+    id: 1, unit: "Unit 1: Hobbies", difficulty: 'EASY',
+    question: "My hobby is ______ dolls. I have more than 20 now.",
+    options: ["collect", "collects", "collecting", "collected"],
+    correctAnswer: 2, explanation: "Sau 'is' hoặc động từ yêu thích, ta dùng V-ing để chỉ sở thích (collecting: việc sưu tầm)."
   },
   {
-    id: 2, unit: "Unit 2", difficulty: 'EASY',
-    question: "There is a large ______ in my living room. We sit there to watch TV.",
-    options: ["fridge", "sofa", "sink", "cupboard"],
-    correctAnswer: 1, explanation: "Sofa là đồ vật dùng để ngồi trong phòng khách."
+    id: 2, unit: "Unit 1: Hobbies", difficulty: 'MEDIUM',
+    question: "______ is quite unusual. Not many people like it.",
+    options: ["Riding a horse", "Playing football", "Watching TV", "Cycling"],
+    correctAnswer: 0, explanation: "Theo sách giáo khoa, cưỡi ngựa (horse riding) được coi là một sở thích khá khác lạ (unusual)."
   },
   {
-    id: 3, unit: "Unit 2", difficulty: 'EASY',
-    imageUrl: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=500&q=80",
-    question: "Look at the picture. What is this?",
-    options: ["A wardrobe", "A microwave", "A dishwasher", "A bookshelf"],
-    correctAnswer: 0, explanation: "Đây là một chiếc tủ quần áo (wardrobe)."
-  },
-  {
-    id: 4, unit: "Unit 1", difficulty: 'EASY',
-    question: "My school has a big ______. We play basketball there.",
-    options: ["classroom", "library", "gym", "canteen"],
-    correctAnswer: 2, explanation: "Gym là nơi tập thể dục và chơi các môn thể thao."
-  },
-  {
-    id: 5, unit: "Vocabulary", difficulty: 'EASY',
-    question: "Từ 'COMPASS' trong tiếng Việt có nghĩa là gì?",
-    options: ["Cái thước kẻ", "Cái la bàn / com-pa", "Cái gọt bút chì", "Cái hộp bút"],
-    correctAnswer: 1, explanation: "Compass vừa có nghĩa là la bàn, vừa là com-pa."
+    id: 3, unit: "Unit 1: Hobbies", difficulty: 'MEDIUM',
+    question: "The sun ______ in the East every morning.",
+    options: ["rise", "rises", "rising", "rose"],
+    correctAnswer: 1, explanation: "Thì hiện tại đơn diễn tả sự thật hiển nhiên. Chủ ngữ 'The sun' số ít nên thêm 's' vào động từ."
   },
 
-  // --- MEDIUM ---
+  // Unit 2: Healthy Living
   {
-    id: 6, unit: "Unit 3", difficulty: 'MEDIUM',
-    question: "Lan is very ______. She likes to talk to everyone.",
-    options: ["shy", "quiet", "creative", "talkative"],
-    correctAnswer: 3, explanation: "Talkative (hay nói) là người thích trò chuyện."
+    id: 4, unit: "Unit 2: Healthy Living", difficulty: 'EASY',
+    question: "You should wear a hat and use suncream to avoid ______.",
+    options: ["flu", "sunburn", "acne", "spots"],
+    correctAnswer: 1, explanation: "Suncream (kem chống nắng) giúp tránh bị cháy nắng (sunburn)."
   },
   {
-    id: 7, unit: "Unit 4", difficulty: 'MEDIUM',
-    question: "Life in the countryside is ______ than life in the city.",
-    options: ["peacefuler", "more peaceful", "most peaceful", "peaceful"],
-    correctAnswer: 1, explanation: "So sánh hơn của tính từ dài 'peaceful' là 'more peaceful'."
+    id: 5, unit: "Unit 2: Healthy Living", difficulty: 'MEDIUM',
+    question: "Eating too much ______ can make you put on weight.",
+    options: ["tofu", "fast food", "vegetables", "fruit"],
+    correctAnswer: 1, explanation: "Đồ ăn nhanh (fast food) chứa nhiều dầu mỡ dễ gây tăng cân."
   },
   {
-    id: 8, unit: "Unit 5", difficulty: 'MEDIUM',
-    imageUrl: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500&q=80",
-    question: "What natural wonder is this?",
-    options: ["Island", "Mountain", "River", "Desert"],
-    correctAnswer: 1, explanation: "Đây là một ngọn núi (mountain)."
-  },
-  {
-    id: 9, unit: "Unit 5", difficulty: 'MEDIUM',
-    question: "You ______ take a waterproof coat. It often rains there.",
-    options: ["must", "mustn't", "can't", "shouldn't"],
-    correctAnswer: 0, explanation: "Must (phải) thể hiện sự cần thiết."
-  },
-  {
-    id: 10, unit: "Unit 3", difficulty: 'MEDIUM',
-    question: "Listen! The girl ______ the piano in the music room.",
-    options: ["plays", "play", "is playing", "are playing"],
-    correctAnswer: 2, explanation: "Dấu hiệu 'Listen!' chỉ hành động đang diễn ra."
-  },
-  {
-    id: 11, unit: "Unit 4", difficulty: 'MEDIUM',
-    question: "The supermarket is ______ to the cinema.",
-    options: ["near", "opposite", "next", "between"],
-    correctAnswer: 2, explanation: "Cấu trúc 'next to' (kế bên)."
-  },
-  {
-    id: 12, unit: "Unit 3", difficulty: 'MEDIUM',
-    question: "My brother is ______. He can play many sports well.",
-    options: ["active", "lazy", "funny", "clever"],
-    correctAnswer: 0, explanation: "Active (năng động) liên quan đến việc chơi thể thao."
-  },
-  {
-    id: 13, unit: "Unit 5", difficulty: 'MEDIUM',
-    question: "Fansipan is the ______ mountain in Vietnam.",
-    options: ["higher", "high", "highest", "more high"],
-    correctAnswer: 2, explanation: "So sánh nhất 'the highest' (cao nhất)."
-  },
-  {
-    id: 14, unit: "Unit 4", difficulty: 'MEDIUM',
-    question: "Excuse me, ______ is the way to the post office?",
-    options: ["where", "what", "which", "how"],
-    correctAnswer: 0, explanation: "Dùng 'where' để hỏi vị trí/địa điểm."
-  },
-  {
-    id: 15, unit: "Unit 1", difficulty: 'MEDIUM',
-    question: "They ______ science and English on Tuesdays.",
-    options: ["has", "have", "studies", "studying"],
-    correctAnswer: 1, explanation: "They + have (có tiết học)."
+    id: 6, unit: "Unit 2: Healthy Living", difficulty: 'HARD',
+    question: "______ more fruit and vegetables to stay fit.",
+    options: ["Eat", "Eats", "Eating", "To eat"],
+    correctAnswer: 0, explanation: "Câu mệnh lệnh đưa ra lời khuyên bắt đầu bằng động từ nguyên thể."
   },
 
-  // --- HARD ---
+  // Unit 3: Community Service
   {
-    id: 16, unit: "Unit 6", difficulty: 'HARD',
-    question: "At Tet, people ______ their houses with peach blossoms.",
-    options: ["make", "build", "decorate", "clean"],
-    correctAnswer: 2, explanation: "Decorate (trang trí) nhà cửa dịp Tết."
+    id: 7, unit: "Unit 3: Community Service", difficulty: 'EASY',
+    question: "They ______ books to homeless children last week.",
+    options: ["donated", "donate", "donating", "donates"],
+    correctAnswer: 0, explanation: "Dấu hiệu 'last week' là thì quá khứ đơn (donated)."
   },
   {
-    id: 17, unit: "Grammar", difficulty: 'HARD',
-    question: "How ______ students are there in your class?",
-    options: ["much", "many", "long", "often"],
-    correctAnswer: 1, explanation: "How many + danh từ số nhiều (students)."
+    id: 8, unit: "Unit 3: Community Service", difficulty: 'MEDIUM',
+    question: "We ______ up litter in the park yesterday afternoon.",
+    options: ["pick", "picked", "picking", "picks"],
+    correctAnswer: 1, explanation: "Thì quá khứ đơn của 'pick' là 'picked'."
   },
   {
-    id: 18, unit: "Unit 6", difficulty: 'HARD',
-    question: "You ______ visit a pagoda to pray for good luck.",
-    options: ["should", "shouldn't", "mustn't", "couldn't"],
-    correctAnswer: 0, explanation: "Should (nên) để đưa ra lời khuyên."
+    id: 9, unit: "Unit 3: Community Service", difficulty: 'MEDIUM',
+    question: "Tutor means ______ younger students with their lessons.",
+    options: ["teaching", "helping", "cleaning", "building"],
+    correctAnswer: 1, explanation: "Tutor có nghĩa là hướng dẫn/giúp đỡ học sinh yếu hơn học tập."
+  },
+
+  // Unit 4: Music and Arts
+  {
+    id: 10, unit: "Unit 4: Music and Arts", difficulty: 'MEDIUM',
+    question: "This painting is ______ as the one I saw last week.",
+    options: ["as expensive", "more expensive", "expensive", "most expensive"],
+    correctAnswer: 0, explanation: "Cấu trúc so sánh bằng: as + adjective + as."
   },
   {
-    id: 19, unit: "Grammar", difficulty: 'HARD',
-    question: "There ______ any oranges in the fridge, but there ______ some apples.",
-    options: ["isn't / are", "aren't / are", "isn't / is", "aren't / is"],
-    correctAnswer: 1, explanation: "Oranges số nhiều (aren't), apples số nhiều (are)."
+    id: 11, unit: "Unit 4: Music and Arts", difficulty: 'HARD',
+    question: "Water puppetry ______ in the North of Viet Nam.",
+    options: ["starts", "originated", "learned", "performed"],
+    correctAnswer: 1, explanation: "Múa rối nước có nguồn gốc (originated) từ miền Bắc Việt Nam."
   },
   {
-    id: 20, unit: "Mixed", difficulty: 'HARD',
-    question: "No one in my class is ______ than Nam.",
-    options: ["tallest", "taller", "the tallest", "as tall"],
-    correctAnswer: 1, explanation: "So sánh hơn: No one is taller than... (Không ai cao hơn...)."
+    id: 12, unit: "Unit 4: Music and Arts", difficulty: 'MEDIUM',
+    question: "My taste in music is different ______ hers.",
+    options: ["to", "as", "from", "with"],
+    correctAnswer: 2, explanation: "Cấu trúc: different from (khác với)."
+  },
+
+  // Unit 5: Food and Drink
+  {
+    id: 13, unit: "Unit 5: Food and Drink", difficulty: 'MEDIUM',
+    question: "How ______ milk do you need for your coffee?",
+    options: ["many", "much", "some", "any"],
+    correctAnswer: 1, explanation: "Milk là danh từ không đếm được nên dùng 'How much'."
+  },
+  {
+    id: 14, unit: "Unit 5: Food and Drink", difficulty: 'EASY',
+    question: "There isn't ______ water left in the bottle.",
+    options: ["some", "any", "many", "a lot"],
+    correctAnswer: 1, explanation: "Dùng 'any' trong câu phủ định với danh từ không đếm được."
+  },
+  {
+    id: 15, unit: "Unit 5: Food and Drink", difficulty: 'HARD',
+    question: "To make an omelette, you need to ______ the eggs first.",
+    options: ["stew", "beat", "boil", "fry"],
+    correctAnswer: 1, explanation: "Làm trứng cuộn cần phải đánh trứng (beat the eggs) trước."
+  },
+
+  // Unit 6: A Visit to a School
+  {
+    id: 16, unit: "Unit 6: A Visit to a School", difficulty: 'MEDIUM',
+    question: "The Temple of Literature is ______ the first floor.",
+    options: ["in", "at", "on", "to"],
+    correctAnswer: 2, explanation: "Dùng giới từ 'on' cho các tầng (on the first floor)."
+  },
+  {
+    id: 17, unit: "Unit 6: A Visit to a School", difficulty: 'MEDIUM',
+    question: "Our school starts ______ 7.30 a.m. every day.",
+    options: ["in", "at", "on", "for"],
+    correctAnswer: 1, explanation: "Dùng 'at' trước mốc thời gian cụ thể."
+  },
+  {
+    id: 18, unit: "Unit 6: A Visit to a School", difficulty: 'HARD',
+    question: "Quoc Hoc - Hue is one of the ______ schools in Viet Nam.",
+    options: ["old", "older", "oldest", "the oldest"],
+    correctAnswer: 2, explanation: "So sánh nhất với tính từ ngắn: the + adj-est."
+  },
+
+  // Mixed Review
+  {
+    id: 19, unit: "Mixed Review", difficulty: 'MEDIUM',
+    question: "Nick ______ playing computer games in his free time.",
+    options: ["loves", "love", "loving", "to love"],
+    correctAnswer: 0, explanation: "Chủ ngữ Nick (số ít) nên động từ 'love' thêm 's'."
+  },
+  {
+    id: 20, unit: "Mixed Review", difficulty: 'HARD',
+    question: "Although I don't really like music, I went to the ______.",
+    options: ["concert", "art gallery", "stadium", "library"],
+    correctAnswer: 0, explanation: "Concert (buổi hòa nhạc) là địa điểm liên quan nhất đến âm nhạc."
   }
 ];

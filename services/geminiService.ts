@@ -12,7 +12,7 @@ export const getAIExtraExplanation = async (question: string, answer: string, un
   try {
     const response = await ai.models.generateContent({
       model: 'gemini-3-flash-preview',
-      contents: `Bạn là cô giáo tiếng Anh Mrs. Hương. Hãy giải thích ngắn (1-2 câu) bằng tiếng Việt cho học sinh lớp 6 về câu: "${question}". Đáp án đúng: "${answer}". Nội dung: Global Success 6, ${unit}.`,
+      contents: `Bạn là cô giáo tiếng Anh Mrs. Hương. Hãy giải thích ngắn (1-2 câu) bằng tiếng Việt cho học sinh lớp 7 về câu: "${question}". Đáp án đúng: "${answer}". Nội dung: Global Success 7, ${unit}.`,
     });
     return response.text || "Học tốt nhé em!";
   } catch (error) {
@@ -30,7 +30,6 @@ export const beautifyPortrait = async (base64Image: string) => {
     throw new Error("API Key is missing. Please select an API Key.");
   }
   
-  // Create a new instance right before the call to use the latest key from the dialog
   const ai = new GoogleGenAI({ apiKey: apiKey });
   const cleanBase64 = base64Image.includes(',') ? base64Image.split(',')[1] : base64Image;
 
@@ -40,7 +39,7 @@ export const beautifyPortrait = async (base64Image: string) => {
       parts: [
         { inlineData: { data: cleanBase64, mimeType: 'image/jpeg' } },
         { 
-          text: `TRANSFORM this image into a professional Vietnamese secondary school student (Grade 6) ID photo.
+          text: `TRANSFORM this image into a professional Vietnamese secondary school student (Grade 7) ID photo.
           
           STRICT REQUIREMENTS:
           1. IDENTITY: Face must be 100% recognizable. Do not change features.
